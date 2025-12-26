@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">VolumeRocker</string>
+    <string name="accessibility_service_description">Allows "VolumeRocker" to detect volume button presses for custom shortcuts</string>
+</resources>
